@@ -28,6 +28,15 @@ layout: common.njk
     <small>コア技術: 3DCAD</small>
   </p>
 
+  <div class="header">📌 EWOW <small>(2013)</small>, EWOM <small>(2025)</small></div>
+  <p>
+    <a class="link" href="https://github.com/zk-phi/ewow" target="_blank">GitHub (Windows)</a>,
+    <a class="link" href="https://github.com/zk-phi/EWOM.spoon" target="_blank">GitHub (Mac)</a>
+  </p>
+  <p>
+    キー入力をジャックして、あらゆるアプリケーションで Emacs コマンドを使えるようにしてしまう Windows / Mac 向けツールです。マクロ機能なども含め大部分のコマンドが移植されています。本家 Emacs になぞらえた設計（hook ベース）になっており、 Emacs ユーザーであれば比較的簡単に拡張できます。 <a class="link" href="https://github.com/zk-phi/ewow-evil" target="_blank">Vim のノーマルモードを再現するプラグイン</a>などもあるので Vim 派の方もぜひ。
+  </p>
+
   <div class="header">📌 company-symbol-after-symbol.el <small>(2021)</small></div>
   <p>
     <a class="link" href="https://github.com/zk-phi/company-symbol-after-symbol" target="_blank">GitHub</a>
@@ -64,6 +73,7 @@ layout: common.njk
 
   <div class="header">📌 Gemini keyboard <small>(2019)</small></div>
   <p>
+    <a class="link" href="https://zk-phi.github.io/keyboard-3d-viewer-poc/gemini.html" target="_blank">3D ビュー</a>,
     <a class="link" href="https://github.com/zk-phi/gemini-keyboard" target="_blank">GitHub</a>
   </p>
   <p>
@@ -76,6 +86,7 @@ layout: common.njk
   <div class="header">📌 Equilibrium keyboard <small>(2020)</small></div>
   <p>
     <a class="link" href="https://zk-phi.booth.pm/items/1999216" target="_blank">BOOTH</a>,
+    <a class="link" href="https://zk-phi.github.io/keyboard-3d-viewer-poc/equilibrium.html" target="_blank">3D ビュー</a>,
     <a class="link" href="https://github.com/zk-phi/equilibrium-keyboard" target="_blank">GitHub</a>
   </p>
   <p>
@@ -88,6 +99,7 @@ layout: common.njk
   <div class="header">📌 Composition keyboard <small>(2020)</small></div>
   <p>
     <a class="link" href="https://zk-phi.booth.pm/items/2279247" target="_blank">BOOTH</a>,
+    <a class="link" href="https://zk-phi.github.io/keyboard-3d-viewer-poc/composition.html" target="_blank">3D ビュー</a>,
     <a class="link" href="https://github.com/zk-phi/composition-keyboard" target="_blank">GitHub</a>
   </p>
   <p>
@@ -146,12 +158,23 @@ layout: common.njk
     grep 結果をそのまま編集し、各ファイルに書き戻せる Emacs プラグインです。ファイルを跨いだ一括置換など、リファクタ作業に便利です。検索部分も Emacs Lisp で実装されているため、 grep コマンドの存在しない環境 (当時の Windows など) でも動作し、 Emacs 特有の正規表現にも対応しています。
   </p>
 
-  <div class="header">📌 EWOW <small>(2013)</small></div>
+  <div class="header">phi-components <small>(2024-/WIP)</small></div>
   <p>
-    <a class="link" href="https://github.com/zk-phi/ewow" target="_blank">GitHub</a>
+    <a class="link" href="https://github.com/zk-phi/phi-components" target="_blank">GitHub</a>
   </p>
   <p>
-    キー入力をジャックして、あらゆるアプリケーションで Emacs コマンドを使えるようにしてしまう Windows 向けツールです。マクロ機能なども含め大部分のコマンドが移植されており普通にかなり便利ですが、 Mac に乗り換えてしまったため現在は使っていません。本家 Emacs になぞらえた設計（hook ベース）になっており、 Emacs ユーザーであれば比較的簡単にコマンドやプラグインを追加できます。 <a class="link" href="https://github.com/zk-phi/ewow-evil" target="_blank">Vim のノーマルモードを再現するプラグイン</a>などもあるので Vim 派の方もぜひ。
+    開発中のデザインシステムです。単一のコードベースから、Pure-CSS な CSS ライブラリ、Web Components ライブラリ、 Preact コンポーネントライブラリの３通りでビルドできる、アイソモーフィックなライブラリを目指しています。 Web Components として使用する際は、あたかも通常のフォーム部品と同じように振る舞うように注意深く実装されており、Vue など他のフレームワークとシームレスに連携します（実際に、デモページは Vue / Vitepress を用いて実装されています）。
+  </p>
+
+  <div class="header">preact-web-components <small>(2025)</small></div>
+  <p>
+    <a class="link" href="https://github.com/zk-phi/preact-web-components" target="_blank">GitHub</a>
+  </p>
+  <p>
+    Preact を用いて Web Components を実装するための、極軽量で型安全なラッパーです。既存実装とは異なり、コンポーネントをネストしても壊れない、slot を用いて children を埋め込める、attribute パーサーをカスタマイズできる等の特徴を持ちます。
+  </p>
+  <p>
+    <small>コア技術: Web Components, Typescript, Signals</small>
   </p>
 
   <div class="header">nasucode <small>(2024)</small></div>
@@ -195,8 +218,9 @@ layout: common.njk
     <small>コア技術: フォント編集</small>
   </p>
 
-  <div class="header">Kastor keyboard <small>(2019)</small></div>
+  <div class="header">Kastor II keyboard <small>(2019)</small></div>
   <p>
+    <a class="link" href="https://zk-phi.github.io/keyboard-3d-viewer-poc/kastor2.html" target="_blank">3D ビュー</a>,
     <a class="link" href="https://github.com/zk-phi/kastor-keyboard" target="_blank">GitHub</a>
   </p>
   <p>
