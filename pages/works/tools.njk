@@ -37,6 +37,31 @@ layout: common.njk
     キー入力をジャックして、あらゆるアプリケーションで Emacs コマンドを使えるようにしてしまう Windows / Mac 向けツールです。マクロ機能なども含め大部分のコマンドが移植されています。本家 Emacs になぞらえた設計（hook ベース）になっており、 Emacs ユーザーであれば比較的簡単に拡張できます。 <a class="link" href="https://github.com/zk-phi/ewow-evil" target="_blank">Vim のノーマルモードを再現するプラグイン</a>などもあるので Vim 派の方もぜひ。
   </p>
 
+  <div class="header">📌 Gemini keyboard <small>(2019)</small></div>
+  <p>
+    <a class="link" href="https://zk-phi.github.io/keyboard-3d-viewer-poc/gemini.html" target="_blank">3D ビュー</a>,
+    <a class="link" href="https://github.com/zk-phi/gemini-keyboard" target="_blank">GitHub</a>
+  </p>
+  <p>
+    縦にも横にもズレた、独特な配列を採用した分割キーボードです。エルゴノミックでありながら、一般的なキーボードで身についたタイピングの癖もそのまま活かせるデザインを目指して発明しました（自作するからには、デバイス側が人間様の癖に合わせるべきという思想があります）。すべてのキーにホームポジション＋１でアクセスできるので、慣れると手を一切移動せずに全ての仕事ができます。アイデア自体はシンプルに見えますが、そこそこの数を設計してきてやっと辿り着いた配列で、分割エルゴノミックキーボードの一つのゴールだと感じています。
+  </p>
+  <p>
+    <small>コア技術: 基板設計 (電子回路, 基板CAD), 3DCAD, 組み込み</small>
+  </p>
+
+  <div class="header">📌 Equilibrium keyboard <small>(2020)</small></div>
+  <p>
+    <a class="link" href="https://zk-phi.booth.pm/items/1999216" target="_blank">BOOTH</a>,
+    <a class="link" href="https://zk-phi.github.io/keyboard-3d-viewer-poc/equilibrium.html" target="_blank">3D ビュー</a>,
+    <a class="link" href="https://github.com/zk-phi/equilibrium-keyboard" target="_blank">GitHub</a>
+  </p>
+  <p>
+    LED を最大限活かすデザインと、シンプルながら均整の取れたレイアウトが特徴の、超コンパクトな一体型自作キーボードです。エルゴノミクスというよりは、ビジュアルや打鍵感・音などを重視した設計になっています。
+  </p>
+  <p>
+    <small>コア技術: 基板設計 (電子回路, 基板CAD), 3DCAD, 組み込み</small>
+  </p>
+
   <div class="header">📌 company-symbol-after-symbol.el <small>(2021)</small></div>
   <p>
     <a class="link" href="https://github.com/zk-phi/company-symbol-after-symbol" target="_blank">GitHub</a>
@@ -69,31 +94,6 @@ layout: common.njk
   </p>
   <p>
     <small>コア技術: パトリシア木, あいまい検索</small>
-  </p>
-
-  <div class="header">📌 Gemini keyboard <small>(2019)</small></div>
-  <p>
-    <a class="link" href="https://zk-phi.github.io/keyboard-3d-viewer-poc/gemini.html" target="_blank">3D ビュー</a>,
-    <a class="link" href="https://github.com/zk-phi/gemini-keyboard" target="_blank">GitHub</a>
-  </p>
-  <p>
-    縦にも横にもズレた、独特な配列を採用した分割キーボードです。エルゴノミックでありながら、一般的なキーボードで身についたタイピングの癖もそのまま活かせるデザインを目指して発明しました（自作するからには、デバイス側が人間様の癖に合わせるべきという思想があります）。すべてのキーにホームポジション＋１でアクセスできるので、慣れると手を一切移動せずに全ての仕事ができます。アイデア自体はシンプルに見えますが、そこそこの数を設計してきてやっと辿り着いた配列で、分割エルゴノミックキーボードの一つのゴールだと感じています。
-  </p>
-  <p>
-    <small>コア技術: 基板設計 (電子回路, 基板CAD), 3DCAD, 組み込み</small>
-  </p>
-
-  <div class="header">📌 Equilibrium keyboard <small>(2020)</small></div>
-  <p>
-    <a class="link" href="https://zk-phi.booth.pm/items/1999216" target="_blank">BOOTH</a>,
-    <a class="link" href="https://zk-phi.github.io/keyboard-3d-viewer-poc/equilibrium.html" target="_blank">3D ビュー</a>,
-    <a class="link" href="https://github.com/zk-phi/equilibrium-keyboard" target="_blank">GitHub</a>
-  </p>
-  <p>
-    LED を最大限活かすデザインと、シンプルながら均整の取れたレイアウトが特徴の、超コンパクトな一体型自作キーボードです。エルゴノミクスというよりは、ビジュアルや打鍵感・音などを重視した設計になっています。
-  </p>
-  <p>
-    <small>コア技術: 基板設計 (電子回路, 基板CAD), 3DCAD, 組み込み</small>
   </p>
 
   <div class="header">📌 Composition keyboard <small>(2020)</small></div>
@@ -158,15 +158,7 @@ layout: common.njk
     grep 結果をそのまま編集し、各ファイルに書き戻せる Emacs プラグインです。ファイルを跨いだ一括置換など、リファクタ作業に便利です。検索部分も Emacs Lisp で実装されているため、 grep コマンドの存在しない環境 (当時の Windows など) でも動作し、 Emacs 特有の正規表現にも対応しています。
   </p>
 
-  <div class="header">phi-components <small>(2024-/WIP)</small></div>
-  <p>
-    <a class="link" href="https://github.com/zk-phi/phi-components" target="_blank">GitHub</a>
-  </p>
-  <p>
-    開発中のデザインシステムです。単一のコードベースから、Pure-CSS な CSS ライブラリ、Web Components ライブラリ、 Preact コンポーネントライブラリの３通りでビルドできる、アイソモーフィックなライブラリを目指しています。 Web Components として使用する際は、あたかも通常のフォーム部品と同じように振る舞うように注意深く実装されており、Vue など他のフレームワークとシームレスに連携します（実際に、デモページは Vue / Vitepress を用いて実装されています）。
-  </p>
-
-  <div class="header">preact-web-components <small>(2025)</small></div>
+  <div class="header">📌 preact-web-components <small>(2025)</small></div>
   <p>
     <a class="link" href="https://github.com/zk-phi/preact-web-components" target="_blank">GitHub</a>
   </p>
@@ -175,6 +167,15 @@ layout: common.njk
   </p>
   <p>
     <small>コア技術: Web Components, Typescript, Signals</small>
+  </p>
+
+  <div class="header">phi-components <small>(2024-/WIP)</small></div>
+  <p>
+    <a class="link" href="https://zk-phi.github.io/phi-components/" target="_blank">ドキュメント</a>,
+    <a class="link" href="https://github.com/zk-phi/phi-components" target="_blank">GitHub</a>
+  </p>
+  <p>
+    開発中のデザインシステムです。単一のコードベースから、Pure-CSS な CSS ライブラリ、Web Components ライブラリ、 Preact コンポーネントライブラリの３通りでビルドできる、アイソモーフィックなライブラリを目指しています。 Web Components として使用する際は、あたかも通常のフォーム部品と同じように振る舞うように注意深く実装されており、Vue など他のフレームワークとシームレスに連携します（実際に、デモページは Vue / Vitepress を用いて実装されています）。
   </p>
 
   <div class="header">nasucode <small>(2024)</small></div>
